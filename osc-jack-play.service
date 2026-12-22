@@ -8,8 +8,8 @@ Environment=XDG_RUNTIME_DIR=/run/user/1000
 # %%d is the systemd-escaped form of %d in the JACK_PLAY_CONNECT_TO pattern.
 # Add --no-register if you do not want the RNBO listener registration.
 # SousaFX-rnbo-2:in%%d
-ExecStart=/home/pi/sousaFX-rpi-scripts/playback/osc-jack-play -c 'SousaFX-rnbo-0:in%%d' /home/pi/sousaFX-rpi-scripts/playback/sound0.wav /home/pi/sousaFX-rpi-scripts/playback/sound1.wav /home/pi/sousaFX-rpi-scripts/playback/sound2.wav /home/pi/sousaFX-rpi-scripts/playback/sound3.wav /home/pi/sousaFX-rpi-scripts/playback/sound4.wav /home/pi/sousaFX-rpi-scripts/playback/sound5.wav /home/pi/sousaFX-rpi-scripts/playback/sound6.wav /home/pi/sousaFX-rpi-scripts/playback/sound7.wav
-WorkingDirectory=/home/pi/sousaFX-rpi-scripts/playback/
+ExecStart=/home/pi/sousaFX-rpi-scripts/osc-jack-play/osc-jack-play -c 'SousaFX-rnbo-0:in%%d' /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound0.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound1.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound2.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound3.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound4.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound5.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound6.wav /home/pi/sousaFX-rpi-scripts/osc-jack-play/sound7.wav
+WorkingDirectory=/home/pi/sousaFX-rpi-scripts/osc-jack-play/
 Restart=always
 RestartSec=5
 User=pi
